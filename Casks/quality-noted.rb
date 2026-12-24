@@ -1,6 +1,6 @@
 cask "quality-noted" do
-  version "27.1.1445"
-  sha256 "2ad13002de36ea6c2539b6b0c087b428ad5078c8b4e4a4e7746c597079a7c30b"
+  version "27.1.1500"
+  sha256 "3fcd763504966eb9210687a82425c94bdecbba7c48de71690427c8f633f399cf"
 
   url "https://github.com/NotedSuiteApps/Quality.Noted/releases/download/v#{version}/Quality.Noted-#{version}.zip"
   name "Quality.Noted"
